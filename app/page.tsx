@@ -80,7 +80,7 @@ export default function LandingPage() {
       <footer className="border-t border-slate-200 bg-white">
         <div className="max-w-6xl mx-auto px-6 py-8">
           <div className="space-y-2 text-center">
-            <p className="font-semibold tracking-tight">OSAS - Online Sales and Supply System</p>
+            <p className="font-semibold tracking-tight">OSAS - Onlisne Sales and Supply System</p>
             <p className="text-sm text-slate-600 font-normal">
               Connecting wholesalers and retailers across India
             </p>
